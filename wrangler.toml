@@ -1,0 +1,12 @@
+name = "webhook"
+main = "worker.js"
+compatibility_date = "2026-06-01"
+
+# KV 绑定：变量名必须是 KV，id 改成你自己的命名空间 id
+# 创建命令：wrangler kv namespace create KV
+[[kv_namespaces]]
+binding = "KV"
+id = "把这里改成你的KV命名空间id"
+
+# 入口密钥不要写在这里，用命令设置：
+# wrangler secret put PATH_SECRET
